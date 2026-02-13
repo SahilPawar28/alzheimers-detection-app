@@ -229,4 +229,4 @@ with main_col_2:
 
 # Footer
 st.markdown("---")
-st.markdown('<p style="text-align:center; color:#475569; font-size:0.8rem;">© 2024 AI Healthcare Diagnostics • Engineered by Sahil • For research purposes only</p>', unsafe_allow_html=True)
+st.markdown('<p style="text-align:center; color:#475569; font-size:0.8rem;">© 2024 AI Healthcare Diagnostics • Engineered by Arya and Sahil • For research purposes only</p>', unsafe_allow_html=True)
